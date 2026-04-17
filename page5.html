@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thank You TRISHA❤️</title>
+
+<style>
+body {
+    margin:0;
+    background:black;
+    color:white;
+    font-family:sans-serif;
+    text-align:center;
+    overflow:hidden;
+}
+
+/* glowing text */
+h1 {
+    margin-top:20%;
+    font-size:40px;
+    color:#ff4d6d;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff4d6d; }
+    to { text-shadow: 0 0 25px #ff4d6d, 0 0 40px #ff4d6d; }
+}
+
+/* floating hearts */
+.heart {
+    position:absolute;
+    color:red;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh);
+        opacity:1;
+    }
+    100% {
+        transform: translateY(-10vh);
+        opacity:0;
+    }
+}
+
+/* button */
+button {
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover {
+    transform:scale(1.1);
+    box-shadow:0 0 15px #ff4d6d;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Thank You For Everything TRISHAAAAAAAAAAAA.. 
+    and i know i really hurt you.. please forgive me  ❤️</h1>
+
+<p>I truly appreciate you... more than words can say 💖</p>
+
+<button onclick="closePage()">Close</button>
+
+<script>
+// floating hearts
+function createHeart(){
+    let heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+10)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+
+// close page
+function closePage(){
+    alert("you can close this tab now ")
+    window.close();
+}
+</script>
+
+</body>
+</html>

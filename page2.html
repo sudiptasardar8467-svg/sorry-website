@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You</title>
+
+<style>
+body {
+    background:black;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+    overflow:hidden;
+}
+
+/* fade animation */
+.line {
+    opacity:0;
+    font-size:20px;
+    margin:20px;
+    animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+    to {opacity:1;}
+}
+
+/* delay for each line */
+.line:nth-child(1){animation-delay:1s;}
+.line:nth-child(2){animation-delay:3s;}
+.line:nth-child(3){animation-delay:5s;}
+.line:nth-child(4){animation-delay:7s;}
+
+button {
+    margin-top:40px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Just a few things... please wait and read all of this from heart  then go to the next page ... 💭</h1>
+
+<div class="line">I never meant to hurt you.......it was just a mistake please forgive this ..</div>
+<div class="line">I understand  you're upset to me ... that`s not a good thing ..if you are upset to me then how can i become happy??????</div>
+<div class="line">i know You deserve respect and honesty... and that`s where i hurt you sorry for that</div>
+<div class="line">And I truly want to do better.... this was just a mistake please forgive this .. i will never gonna be happen anymore .. i promiseee</div>
+
+<button onclick="nextPage()">Next</button>
+
+<script>
+function nextPage(){
+    window.location.href = "page3.html";
+}
+</script>
+
+</body>
+</html>

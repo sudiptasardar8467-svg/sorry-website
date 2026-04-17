@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+    margin:0;
+    background:black;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+    overflow:hidden;
+}
+.star {
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+}
+.container {
+    margin-top:20%;
+}
+button {
+    padding:12px 25px;
+    background:#ff4d6d;
+    border:none;
+    border-radius:20px;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Hey TRISHA❤️</h1>
+    <p>I made something for you...</p>
+    <button onclick="nextPage()">Click Here</button>
+</div>
+
+<script>
+function nextPage(){
+    window.location.href = "page2.html";
+}
+
+// stars
+for(let i=0;i<100;i++){
+    let star=document.createElement('div');
+    star.className='star';
+    star.style.top=Math.random()*100+'vh';
+    star.style.left=Math.random()*100+'vw';
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>

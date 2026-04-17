@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorry</title>
+<style>
+body {
+    background:black;
+    color:white;
+    text-align:center;
+    padding-top:100px;
+}
+button {
+    padding:10px 20px;
+    background:#ff4d6d;
+    border:none;
+    border-radius:20px;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<h1>I'm Sorry TRISHA 💔</h1>
+
+<p id="text"></p>
+
+<button onclick="nextPage()">Next</button>
+
+<script>
+let msg="I know I made a mistake... and I truly regret it. You mean a lot to me and ..I never wanted to hurt you... DEKH AMI HOITO SOTTI EMON KICHU BOLECHI JETA TE TUI HURT HOYECHIS ... BUT REALLY I NEVER MEAN TO HURT YOU.. AMI JANI TUI AMR UPOR REGE ACHIS .. SOTTI AMI JA KICHU BOLI BA KORI .. SETA TE AMR KONO INTENSION THAKE NA TOKE HURT KORAR ... I AM REALLY EXTREMLY SORRYYYYYY FOR THAT... IT IS PROMISE TO YOU I WILL NEVER GONNA BE MAKE THIS MISKATE ANYMORE .. PLEASE FORGIVE ME ...SORRYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY FOR EVERYTHING";
+
+let i=0;
+function typing(){
+    if(i<msg.length){
+        document.getElementById("text").innerHTML+=msg.charAt(i);
+        i++;
+        setTimeout(typing,40);
+    }
+}
+typing();
+
+function nextPage(){
+    window.location.href = "page4.html";
+}
+</script>
+
+</body>
+</html>
